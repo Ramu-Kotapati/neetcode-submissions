@@ -11,5 +11,6 @@ public:
          }
          map.insert({nums[i],i});
         }
+         return {};
     }
 };
