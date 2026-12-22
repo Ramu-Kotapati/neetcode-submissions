@@ -15,16 +15,16 @@ public:
     int kthSmallest(TreeNode* root, int k) {
         if(!root)return -1;
         vector<int>res;
-        dfs_preorder(root,res);
+        dfs_inorder(root,res);
         return res[k-1];
 
     }
-    void dfs_preorder(TreeNode *node,vector<int>&res)
+    void dfs_inorder(TreeNode *node,vector<int>&res)
     {
         if(!node)return ;
-        dfs_preorder(node->left,res);
+        dfs_inorder(node->left,res);
         res.push_back(node->val);
-        dfs_preorder(node->right,res);
+        dfs_inorder(node->right,res);
 
 
     }
